@@ -95,18 +95,18 @@ export const eventCategories = [
 ];
 
 export const crewImages = [
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-1.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-2.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-3.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-4.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-5.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-6.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-7.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-8.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-9.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-10.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-11.jpg",
-  "http://www.all4onevents.com/wp-content/uploads/wp-image-slider-with-lightbox/IMG-12.jpg"
+  "https://images.unsplash.com/photo-1762504629146-20829fea9749",
+  "https://images.unsplash.com/photo-1740153204804-200310378f2f",
+  "https://images.unsplash.com/photo-1736939666660-d4c776e0532c",
+  "https://images.unsplash.com/photo-1762504629146-20829fea9749",
+  "https://images.unsplash.com/photo-1540575467063-178a50c2df87",
+  "https://images.unsplash.com/photo-1561489396-888724a1543d",
+  "https://images.unsplash.com/photo-1712314947761-a8d718bd8c32",
+  "https://images.unsplash.com/photo-1719410876441-48357b53e6fd",
+  "https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b",
+  "https://images.unsplash.com/photo-1553545894-cf4d7f2bf8ac",
+  "https://images.unsplash.com/photo-1543499605-27b5abdfeb04",
+  "https://images.unsplash.com/photo-1740153204804-200310378f2f"
 ];
 
 export const stats = [
